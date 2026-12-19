@@ -26,12 +26,17 @@ body {
     text-rendering: optimizeLegibility;
 }
 
+.icon-round {
+    border-radius: 50%;
+}
+
 .wrap {
     position: relative;
     z-index: 1;
     width: 100%;
     max-width: 460px;
     margin: 0 auto;
+    padding:38px 22px calc(38px + env(safe-area-inset-bottom))
 }
 a {
     color: inherit;
@@ -184,7 +189,7 @@ section {
 }
 .r-name {
     display:block;
-    font-size:13px;
+    font-size:16px;
     font-weight:500;
     letter-spacing:-.008em;
     color:#f4efe7
@@ -192,7 +197,7 @@ section {
 .r-handle {
     display:block;
     margin-top:2px;
-    font-size:10px;
+    font-size:13px;
     color:var(--ink-3);
     letter-spacing:.02em;
     white-space:nowrap;
@@ -209,8 +214,6 @@ section {
 
 .r-img {
     display: block;
-    width: 70%;
-    height: 70%;
     border-radius: 50%;
     object-fit: cover;
     filter: saturate(.97) contrast(1.05);
@@ -272,7 +275,7 @@ section {
         width:132px;
         height:132px
     }
-    .foot {
-        padding-bottom: 52px;
+    .card {
+        padding: 13px;
     }
 }
